@@ -42,7 +42,7 @@
   "dependencies": {
     "@rollup/plugin-terser": "^1.0.0",
     "eslint": "^10.5.0",
-    "rollup": "^4.62.0"
+    "rollup": "^5.1.0"
   },
   "devDependencies": {
     "@shgysk8zer0/eslint-config": "^1.1.0"
